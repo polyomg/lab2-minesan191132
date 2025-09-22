@@ -14,7 +14,7 @@ import Poly.edu.Product2.Model.Product;
 
 @Controller
 @RequestMapping("/product")
-public class ProductController {
+public class ProductController2 {
     @GetMapping("/form")
     public String form(Model model) {
     	Product p = new Product();
